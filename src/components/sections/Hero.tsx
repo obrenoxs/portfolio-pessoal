@@ -73,9 +73,9 @@ export function Hero() {
                 variants={contentVariants}
                 className="max-w-xl font-mono text-sm text-fg-secondary sm:text-base"
               >
-                18 anos · Desenvolvedor Backend Java em formação
-                <br />
-                Análise e Desenvolvimento de Sistemas (FATEC) · Eng. de Software
+                Estudante de Engenharia de Software e Análise e
+                Desenvolvimento de Sistemas, com foco em backend Java,
+                arquitetura de sistemas e construção de soluções escaláveis.
               </motion.p>
 
               <motion.div
