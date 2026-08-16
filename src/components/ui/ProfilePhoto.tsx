@@ -35,7 +35,7 @@ export function ProfilePhoto({ src }: { src?: string }) {
             alt="Foto de Breno Oliveira de Souza"
             fill
             sizes="(min-width: 1024px) 288px, (min-width: 640px) 256px, 192px"
-            className="object-cover"
+            className="object-cover object-bottom"
             priority
           />
         ) : (

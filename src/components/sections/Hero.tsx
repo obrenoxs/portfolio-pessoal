@@ -103,7 +103,7 @@ export function Hero() {
             </div>
 
             <div className="order-1 lg:order-2">
-              <ProfilePhoto />
+              <ProfilePhoto src="/images/profile.png" />
             </div>
           </div>
         )}
