@@ -26,7 +26,9 @@ export const metadata: Metadata = {
     "Portfólio de Breno Oliveira de Souza, desenvolvedor backend Java em formação. Arquitetura orientada a eventos, APIs REST, testes automatizados.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
       lang="pt-BR"
