@@ -35,7 +35,7 @@ const BADGES = [
 const STATS = [
   { value: "+2", label: "Projetos em destaque" },
   { value: "Java", label: "Backend focado" },
-  { value: "Full-stack", label: "Do banco de dados ao frontend" },
+  { value: "Software Engineer", label: "Do planejamento até aplicações escaláveis" },
   { value: "∞", label: "Sempre aprendendo" },
 ];
 

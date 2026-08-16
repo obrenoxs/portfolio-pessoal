@@ -1,7 +1,16 @@
 "use client";
 
 import { motion, type Variants } from "framer-motion";
-import { GraduationCap, Wrench, Users } from "lucide-react";
+import {
+  Languages,
+  BookOpen,
+  LayoutTemplate,
+  Braces,
+  GraduationCap,
+  Coffee,
+  Cloud,
+  Rocket,
+} from "lucide-react";
 
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as const;
 
@@ -24,36 +33,76 @@ type TimelineItem = {
 
 const TIMELINE: TimelineItem[] = [
   {
-    period: "01/2026 — atual",
-    title: "Jovem Aprendiz, Mecânico Montador de Estrutura de Aeronaves",
-    org: "Embraer",
+    period: "05/2025 — atual",
+    title: "Inglês",
+    org: "Wizard",
     description:
-      "Montagem de estruturas aeronáuticas com leitura de desenho técnico e processos de planejamento — rotina que exige precisão, padrão de qualidade rigoroso e trabalho em equipe, princípios que carrego pro código também.",
-    icon: Wrench,
+      "Abordagem comunicativa e prática constante, do básico ao avançado — em andamento até hoje, porque documentação técnica e comunidade dev são majoritariamente em inglês.",
+    icon: Languages,
   },
   {
-    period: "2026 — 2029",
-    title: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
-    org: "FATEC Botucatu",
+    period: "01/2026",
+    title: "Algoritmos e Lógica de Programação",
+    org: "Curso em Vídeo — Gustavo Guanabara",
     description:
-      "Estrutura de Dados, Arquitetura e Organização de Computadores, Banco de Dados, Segurança da Informação, Programação Orientada a Objetos.",
+      "Primeira imersão em lógica de programação, usando pseudocódigo para consolidar estruturas condicionais, repetição e vetores antes de partir pra uma linguagem real.",
+    icon: BookOpen,
+  },
+  {
+    period: "02/2026",
+    title: "HTML5 & CSS3",
+    org: "Curso em Vídeo — Gustavo Guanabara",
+    description:
+      "Fundamentos de estruturação e estilização de páginas web — a base do front-end que uso até hoje pra montar interfaces simples.",
+    icon: LayoutTemplate,
+  },
+  {
+    period: "04/2026",
+    title: "Java Primeiros Passos: Lógica de Programação e Algoritmos",
+    org: "Udemy — Nélio Alves",
+    description:
+      "Reforço da lógica de programação já usando Java como linguagem, preparando terreno pro curso avançado do mesmo professor.",
+    icon: Braces,
+  },
+  {
+    period: "05/2026 — 05/2030",
+    title: "Engenharia de Software (EAD)",
+    org: "Bacharelado",
+    description:
+      "Arquitetura de software, engenharia de requisitos, metodologias ágeis e testes de software — cursado em paralelo ao tecnólogo.",
     icon: GraduationCap,
   },
   {
-    period: "2026 — 2030",
-    title: "Bacharelado em Engenharia de Software (EAD)",
-    org: "UniFatecie",
+    period: "06/2026",
+    title: "Java Completo: POO, Spring Boot e Desenvolvimento Backend",
+    org: "Udemy — Nélio Alves",
     description:
-      "Arquitetura de Software, Engenharia de Requisitos, Metodologias Ágeis, Testes de Software — cursado em paralelo à FATEC.",
-    icon: GraduationCap,
+      "Mais de 50 horas cobrindo orientação a objetos, JDBC, JPA/Hibernate e construção de web services com Spring Boot — a virada de chave pro backend.",
+    icon: Coffee,
   },
   {
-    period: "01/2025 — 12/2025",
-    title: "Jovem Aprendiz, Assistente Administrativo",
-    org: "Caio Induscar",
+    period: "07/2026",
+    title: "Spring Boot REST APIs | AWS e GCP com Java e Docker",
+    org: "Udemy — Leandro Costa",
     description:
-      "Conduzi processos de admissão de novos colaboradores (30+ pessoas/dia) e ministrei palestra sobre esses processos para mais de 150 alunos no SENAI — eleito melhor aluno da turma por desempenho técnico e comportamental.",
-    icon: Users,
+      "Construção de uma API REST do zero até o deploy em nuvem, incluindo Docker, autenticação JWT e pipeline de CI/CD — juntando as peças de um projeto real.",
+    icon: Cloud,
+  },
+  {
+    period: "07/2026 — atual",
+    title: "Construção de projetos pessoais",
+    org: "Aprendizado aplicado",
+    description:
+      "Comecei a aplicar tudo isso em projetos próprios, com foco em evolução constante e resolução de problemas reais — foi aqui que nasceu o Monexus Finance.",
+    icon: Rocket,
+  },
+  {
+    period: "08/2026 — 06/2029",
+    title: "Análise e Desenvolvimento de Sistemas",
+    org: "Tecnólogo",
+    description:
+      "Estrutura de dados, banco de dados, redes de computadores e segurança da informação, complementando a base teórica da Engenharia de Software.",
+    icon: GraduationCap,
   },
 ];
 
@@ -87,26 +136,25 @@ export function About() {
             className="flex flex-col gap-5 text-base leading-relaxed text-fg-secondary"
           >
             <p>
-              Tenho 18 anos e sou movido por uma curiosidade meio teimosa: entender
-              como as coisas funcionam por dentro — seja uma estrutura de
-              aeronave ou uma API. É esse mesmo instinto que me trouxe pro
-              backend: gosto de mexer na parte que sustenta tudo, mesmo que
-              ninguém veja.
+              Tenho 18 anos e minha entrada em tecnologia começou do jeito
+              mais direto possível: aprendendo a pensar em lógica antes de
+              aprender qualquer linguagem. Fui construindo essa base sozinho,
+              curso por curso, até conseguir montar minha primeira API do
+              zero.
             </p>
             <p>
-              Hoje concilio a rotina de Jovem Aprendiz na Embraer com dois
-              cursos simultâneos em tecnologia — e antes disso, passei um ano
-              em um setor administrativo, orientando dezenas de pessoas por
-              dia. Foi ali que aprendi que comunicação clara importa tanto
-              quanto código limpo: as duas coisas são sobre reduzir confusão
-              pra quem vem depois de você.
+              Hoje curso Análise e Desenvolvimento de Sistemas e Engenharia
+              de Software simultaneamente, mas boa parte do que sei veio de
+              estudo independente — cursos específicos de Java, Spring Boot,
+              containers e nuvem, escolhidos um a um pra preencher lacunas
+              reais, não por obrigação de grade curricular.
             </p>
             <p>
-              No código, isso vira prática: arquitetura pensada antes de
-              escrever a primeira linha, testes automatizados que dão
-              confiança pra mexer sem medo, e documentação que explica o
-              porquê, não só o como. Prefiro entregar algo menor e sólido do
-              que algo grande e frágil.
+              Gosto de arquitetura pensada antes da primeira linha de código,
+              de testes automatizados que dão confiança pra mexer sem medo, e
+              de documentação que explica o porquê, não só o como. Prefiro
+              entregar algo menor e sólido do que algo grande e frágil — e é
+              assim que penso cada projeto pessoal que construo.
             </p>
           </motion.div>
 
@@ -125,7 +173,7 @@ export function About() {
                     x: 0,
                     transition: {
                       duration: 0.5,
-                      delay: idx * 0.1,
+                      delay: idx * 0.08,
                       ease: EASE_OUT_EXPO,
                     },
                   }),
