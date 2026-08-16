@@ -26,14 +26,14 @@ const contentVariants: Variants = {
 };
 
 const BADGES = [
-  { icon: Briefcase, label: "Aberto a estágio" },
+  { icon: Briefcase, label: "Aberto a novas oportunidades" },
   { icon: ServerCog, label: "Foco em Backend Java" },
   { icon: Network, label: "Arquitetura de sistemas" },
   { icon: InfinityIcon, label: "Aprendizado contínuo" },
 ];
 
 const STATS = [
-  { value: "2", label: "Projetos em destaque" },
+  { value: "+2", label: "Projetos em destaque" },
   { value: "Java", label: "Backend focado" },
   { value: "Arquitetura", label: "Orientada a eventos" },
   { value: "∞", label: "Sempre aprendendo" },
