@@ -17,7 +17,14 @@ const contentVariants = {
  * Sem `src`, mostra um placeholder com iniciais no mesmo estilo visual do site.
  * Quando a foto real existir, passe src="/images/profile.jpg" (arquivo em /public/images).
  */
-export function ProfilePhoto({ src }: { src?: string }) {
+export function ProfilePhoto({
+  src,
+  rotateDeg = 0,
+}: {
+  src?: string;
+  /** Correção de inclinação em graus (a foto original pode ter leve tilt de ângulo de câmera). */
+  rotateDeg?: number;
+}) {
   return (
     <motion.div
       initial="hidden"
@@ -36,6 +43,7 @@ export function ProfilePhoto({ src }: { src?: string }) {
             fill
             sizes="(min-width: 1024px) 288px, (min-width: 640px) 256px, 192px"
             className="object-cover object-bottom"
+            style={{ transform: `rotate(${rotateDeg}deg) scale(1.08)` }}
             priority
           />
         ) : (
